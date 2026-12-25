@@ -7,6 +7,12 @@
 
 I ran repetition-code memory experiments on IBM's superconducting hardware (`ibm_pittsburgh`) and decoded them with a hybrid graph neural network + recurrent neural network (GNN+RNN). The decoder is trained directly on the experimental data and compared against a correlation-weighted MWPM baseline. The project builds on the master's thesis *Sequential Graph-Based Decoding of the Surface Code using a Hybrid Graph and Recurrent Neural Network Model* by Ole Larsen Fjeldså and Gustaf Jonasson Johansson ([Olfj/QEC_GNN-RNN](https://github.com/Olfj/QEC_GNN-RNN)), which used the model on simulated surface-code data.
 
+**Result:** at distance 15 and 50 rounds, the GNN+RNN had about 40 % lower logical error per cycle than MWPM in the two runs with added noise, and 9 % higher in the run without. These are validation numbers with no separate test set ([details and caveats](#gnnrnn-vs-mwpm-on-binary-hardware-data-d--15-t--50)).
+
+**What is mine:** the hardware experiments, the IBM data pipelines, the soft-information work, the MWPM baseline and the analysis. The GNN+RNN model and the original code base come from Fjeldså and Jonasson Johansson, and Moritz Lange contributed code, including the per-time-step labels.
+
+**Background:** my bachelor's thesis, [Data-driven Decoding of Quantum Error Correcting Repetition Codes using Graph Neural Networks](https://hdl.handle.net/20.500.12380/309465) (Chalmers, 2025), which compared a GNN with MWPM on `ibm_marrakesh`.
+
 > The research code and results are from summer 2025.
 
 ---
